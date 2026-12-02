@@ -1,0 +1,6 @@
+# Probado con Python 3.12 en macOS (Apple Silicon).
+mediapipe==1.2.3            # detección de manos (HandLandmarker); instala OpenCV y sounddevice
+opencv-contrib-python>=5.0  # OpenCV 5 dibuja el texto con tildes. No instales también opencv-python: chocan.
+numpy
+sounddevice                 # salida de audio
+imageio-ffmpeg              # trae ffmpeg, para grabar vídeo con la tecla R

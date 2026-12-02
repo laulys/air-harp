@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# se generan al usar el arpa
+models/
+capturas/
+grabaciones/
+
+# tus melodías para el modo guía
+melodias/mias/

@@ -1,0 +1,6 @@
+# Oda a la alegría (Beethoven)
+escala: mayor
+Mi4 Mi4 Fa4 Sol4 Sol4 Fa4 Mi4 Re4
+Do4 Do4 Re4 Mi4 Mi4 Re4 Re4
+Mi4 Mi4 Fa4 Sol4 Sol4 Fa4 Mi4 Re4
+Do4 Do4 Re4 Mi4 Re4 Do4 Do4
