@@ -2,9 +2,9 @@
 
 **Un instrumento que se toca en el aire, delante de la webcam.** Dibujas cuerdas de luz entre tus manos, se quedan flotando y las tocas con el dedo índice. Cuanto más larga es la cuerda, más grave suena.
 
-[![Demostración: con las dos manos dibujo cuerdas de luz de colores y las toco cruzándolas con el índice; vibran y sueltan chispas](docs/demo.gif)](docs/demo.mp4)
+[![Demostración: con las dos manos dibujo cuerdas de luz de colores y las toco cruzándolas con el índice; vibran y sueltan chispas](docs/demo.gif)](https://github.com/laulys/air-harp/raw/main/docs/demo.mp4)
 
-▶️ [Ver la demo con sonido](docs/demo.mp4) · 🎵 [Tocando la Canción de Saria de Zelda](#tocando-zelda)
+▶️ [Descargar la demo con sonido](https://github.com/laulys/air-harp/raw/main/docs/demo.mp4) · 🎵 [Tocando la Canción de Saria de Zelda](#tocando-zelda)
 
 No hace falta más hardware que la cámara del portátil. Está hecho en Python: [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker) sigue las manos, OpenCV dibuja y un sintetizador propio, escrito con numpy, pone el sonido de guitarra acústica.
 
@@ -12,9 +12,9 @@ No hace falta más hardware que la cámara del portátil. Está hecho en Python:
 
 Con la escala de ocarina y el modo guía, la cuerda de la siguiente nota se ilumina y se puede tocar la Canción de Saria de *Zelda: Ocarina of Time*.
 
-[![Tocando la Canción de Saria: cuerdas verticales, una por nota, que toco una a una con el índice](docs/zelda.gif)](docs/zelda.mp4)
+[![Tocando la Canción de Saria: cuerdas verticales, una por nota, que toco una a una con el índice](docs/zelda.gif)](https://github.com/laulys/air-harp/raw/main/docs/zelda.mp4)
 
-▶️ [Ver con sonido](docs/zelda.mp4)
+▶️ [Descargar con sonido](https://github.com/laulys/air-harp/raw/main/docs/zelda.mp4)
 
 ## Qué puedes hacer
 
