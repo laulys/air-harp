@@ -28,6 +28,7 @@ import subprocess
 import sys
 import threading
 import time
+import unicodedata
 import urllib.request
 import wave
 from collections import deque
@@ -279,8 +280,18 @@ class OneEuro:
         return self.x
 
 
+# OpenCV 5 dibuja tildes y eñes; OpenCV 4 (el que hay para Mac Intel) las pinta como «?».
+_CV2_ASCII_ONLY = int(cv2.__version__.split(".")[0]) < 5
+
+
+def _ascii(text: str) -> str:
+    return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii")
+
+
 def put_text(img, text, org, scale, color=(235, 235, 235), thick=1, center=False):
     font = cv2.FONT_HERSHEY_SIMPLEX
+    if _CV2_ASCII_ONLY:
+        text = _ascii(text)
     x, y = org
     if center:
         (tw, th), _ = cv2.getTextSize(text, font, scale, thick)
@@ -1168,7 +1179,7 @@ class Harp:
                      (int(16 * sc), H - int(12 * sc)), 0.45 * sc, (170, 170, 170))
             n = len(self.strings)
             info = f"escala {SCALE_LABELS[self.scale_name]}   {n} cuerda{'' if n == 1 else 's'}   {fps:4.0f} fps"
-            (tw, _), _ = cv2.getTextSize(info, cv2.FONT_HERSHEY_SIMPLEX, 0.45 * sc, 1)
+            (tw, _), _ = cv2.getTextSize(_ascii(info) if _CV2_ASCII_ONLY else info, cv2.FONT_HERSHEY_SIMPLEX, 0.45 * sc, 1)
             put_text(out, info, (W - tw - int(16 * sc), int(28 * sc)), 0.45 * sc, (170, 170, 170))
 
         if rec is None:

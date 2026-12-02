@@ -28,6 +28,8 @@ Con la escala de ocarina y el modo guía, la cuerda de la siguiente nota se ilum
 
 Necesitas un Mac con webcam y Python 3.12 (`brew install python@3.12`). Está probado en macOS con Apple Silicon y Python 3.12; con versiones más nuevas de Python, MediaPipe puede no instalarse.
 
+**¿Mac Intel?** También funciona. MediaPipe dejó de publicar versiones para Intel, así que `requirements.txt` instala solo las últimas que sí existen (MediaPipe 0.10.21, OpenCV 4.11, numpy 1.x). Hace falta macOS 13 o posterior. La única diferencia que se nota es que los textos de la pantalla salen sin tildes.
+
 **Lo más rápido:** descarga el repositorio y haz doble clic en `arpa.command`. La primera vez instala lo necesario (un par de minutos) y después abre el arpa.
 
 **A mano:**

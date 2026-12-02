@@ -1,6 +1,12 @@
-# Probado con Python 3.12 en macOS (Apple Silicon).
-mediapipe==1.2.3            # detección de manos (HandLandmarker); instala OpenCV y sounddevice
-opencv-contrib-python>=5.0  # OpenCV 5 dibuja el texto con tildes. No instales también opencv-python: chocan.
-numpy
+# Probado con Python 3.12 en macOS (Apple Silicon e Intel).
+# Mac con Apple Silicon (y el resto de sistemas): versiones actuales.
+mediapipe==1.2.3; sys_platform != "darwin" or platform_machine != "x86_64"
+opencv-contrib-python>=5.0; sys_platform != "darwin" or platform_machine != "x86_64"   # OpenCV 5 dibuja el texto con tildes
+numpy; sys_platform != "darwin" or platform_machine != "x86_64"
+# Mac Intel: MediaPipe dejó de publicar versiones para Intel en la 0.10.21; estas son las últimas que se instalan.
+mediapipe==0.10.21; sys_platform == "darwin" and platform_machine == "x86_64"
+opencv-contrib-python==4.11.0.86; sys_platform == "darwin" and platform_machine == "x86_64"
+numpy<2; sys_platform == "darwin" and platform_machine == "x86_64"
+# En todos. No instales también opencv-python: choca con opencv-contrib-python.
 sounddevice                 # salida de audio
 imageio-ffmpeg              # trae ffmpeg, para grabar vídeo con la tecla R
